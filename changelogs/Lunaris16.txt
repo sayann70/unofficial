@@ -1,3 +1,14 @@
+Lunaris-AOSP | 3.8 | Android 16-QPR2
+Build Date - 18/02/26
+- Initial A16-QPR2 Build.
+- Kernel is rebased to sm8250, with BPF backports.
+- Debug tools added again.
+- Switched to latest clang
+- Override kernel BPF version
+- Drop debug.sf.disable_client_composition_cache
+- Disable high performance transitions
+- Convert config_screenBrightnessDoze to float
+
 Lunaris-AOSP | 3.6 | Android 16
 Build Date - 13/12/25
 - Imported WiFiOverlay from sm6150 source
