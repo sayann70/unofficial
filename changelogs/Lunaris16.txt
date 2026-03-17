@@ -1,5 +1,5 @@
 Lunaris-AOSP | 3.8 | Android 16-QPR2
-Build Date - 18/02/26
+Build Date - 18/03/26
 - Initial A16-QPR2 Build.
 - Kernel is rebased to sm8250, with BPF backports.
 - Debug tools added again.
