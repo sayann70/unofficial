@@ -1,3 +1,13 @@
+Lunaris-AOSP | 3.9 | Android 16-QPR2
+Build Date - 06/04/26
+- Build vendor.qti.hardware.capabilityconfigstore@1.0
+- Start hwcomposer after bootanimation
+- Label aware properties
+- Drop c2 input surface
+- Address Fling sepolicy denials
+- Drop renderthread.skia.reduceopstasksplitting
+- more Misc changes
+
 Lunaris-AOSP | 3.8 | Android 16-QPR2
 Build Date - 18/03/26
 - Initial A16-QPR2 Build.
