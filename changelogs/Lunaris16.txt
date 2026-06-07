@@ -1,3 +1,12 @@
+Lunaris-AOSP | 3.10 | Android 16-QPR2
+Build Date - 07/06/26
+- Nightlight Livedisplay Extradim Fixed 
+- Switched to sm8250 hals 
+- Update Dalvik vm props for android 16
+- Enable full ART optimizations with VDEX/ODEX
+- Enable R8 optimizations for SystemUI & system_server
+- More Misc changes
+
 Lunaris-AOSP | 3.9 | Android 16-QPR2
 Build Date - 06/04/26
 - Build vendor.qti.hardware.capabilityconfigstore@1.0
