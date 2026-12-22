@@ -1,3 +1,31 @@
+Lunaris-AOSP | 3.14 | Android 16-QPR2
+Build Date - 21/12/26
+- Switch to common AIDL IR service and remove duplicate IR HAL declaration
+- Switch to real boolean value of skip_speaker_layout_channel_mask_field in Soong config
+- Opt out of speaker_layout_channel_mask field
+- Address bluetooth SELinux denials
+- Label missing ril and wlan property and remove duplicated ro.wlan.chip policy
+- Audio Effects: Drop hw acc 7d1580bd-297f-4683-9239-e475b6d1d69f
+- Disable bluetooth A2DP hardware offload
+- Update sha1sum for pinned EGL and thermal configs
+- Build vendor based android.frameworks.sensorservice@1.0
+- Build camera provider and device from source
+- Use "libidl_shim" and "libpiex_shim" from source
+- Remove samsung debug tools and fwk-detect lib from PRODUCT_PACKAGES
+- Set FCM level to 7
+- Compile the kernel without GCC
+- Rework thermal
+- Disable watermark_boost_factor to prevent kswapd panic
+- Lower vm.swappiness to 80 for balanced memory reclamation
+- Tune vfs_cache_pressure to prevent kernel Slab bloat
+- Fixup dalvik|art|usap tuning regressions
+- Dalvik: pinner quota to dalvik heap props for 4GB
+- Drop useless displayfeature
+- Switch to AOSP WFD
+- Set default pin amount for home app
+- Bind mount bms cycle_count to battery cycle_count
+- More Misc changes
+
 Lunaris-AOSP | 3.12 | Android 16-QPR2
 Build Date - 18/07/26
 - Define vm/vfs_cache_pressure for bengal/khaje
