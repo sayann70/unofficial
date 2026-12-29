@@ -1,3 +1,9 @@
+Lunaris-AOSP | 3.15 | Android 16-QPR2
+Build Date - 29/12/26
+- Set default hotspot SSID as device name
+- Set VENDOR_SECURITY_PATCH to PLATFORM_SECURITY_PATCH
+- Disable unsupported 6 GHz support
+
 Lunaris-AOSP | 3.14 | Android 16-QPR2
 Build Date - 21/12/26
 - Switch to common AIDL IR service and remove duplicate IR HAL declaration
